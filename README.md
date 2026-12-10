@@ -17,6 +17,7 @@ Once that is complete, it runs a playbook which additionally installs
 - aws cli
 - passwordless sudo
 - Informative zsh prompt
+- Trivy security scanner
 
 ## Installation
 
@@ -70,5 +71,7 @@ You can run the playbooks individually or in the collected dev-environment playb
 [Installing or updating to the latest version of the AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
 
 [signing commits](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits)
+
+[Installing Trivy](https://trivy.dev/latest/getting-started/installation/)
 
 [customizing my zsh prompt](https://dev.to/cassidoo/customizing-my-zsh-prompt-3417)

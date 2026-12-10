@@ -1,0 +1,19 @@
+# @see https://trivy.dev/latest/getting-started/installation/
+- name: Trivy security scanner for containers, filesystems, IaC and SBOMs
+  hosts: localhost
+
+  tasks:
+    - name: Install trivy via brew
+      community.general.homebrew:
+        name: trivy
+        state: latest
+
+    - name: Verify the installation worked
+      ansible.builtin.command:
+        cmd: trivy --version
+      register: trivy_version
+      changed_when: false
+
+    - name: Show installed trivy version
+      ansible.builtin.debug:
+        msg: "{{ trivy_version.stdout_lines[0] }}"
