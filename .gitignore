@@ -1,0 +1,4 @@
+# Editor and tool local state
+.history/
+.idea/
+.trunk/
