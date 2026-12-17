@@ -7,3 +7,4 @@
 - import_playbook: playbooks/aws-cli.yml
 - import_playbook: playbooks/mysql-workbench.yml
 - import_playbook: playbooks/trivy.yml
+- import_playbook: playbooks/google-chrome-canary.yml

@@ -1,0 +1,11 @@
+---
+# @see https://formulae.brew.sh/cask/google-chrome@canary
+- name: Install Google Chrome Canary on macOS
+  hosts: macos
+  gather_facts: false
+
+  tasks:
+    - name: Install Google Chrome Canary using Homebrew Cask
+      community.general.homebrew_cask:
+        name: google-chrome@canary
+        state: present
