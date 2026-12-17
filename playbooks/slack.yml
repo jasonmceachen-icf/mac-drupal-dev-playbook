@@ -1,0 +1,9 @@
+---
+- name: Slack
+  hosts: localhost
+
+  tasks:
+  - name: Install Slack
+    community.general.homebrew_cask:
+      name: slack
+      state: present
