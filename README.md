@@ -18,6 +18,7 @@ Once that is complete, it runs a playbook which additionally installs
 - passwordless sudo
 - Informative zsh prompt
 - Trivy security scanner
+- pre-commit git hook manager
 - Google Chrome Canary
 
 ## Installation
@@ -74,6 +75,8 @@ You can run the playbooks individually or in the collected dev-environment playb
 [signing commits](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits)
 
 [Installing Trivy](https://trivy.dev/latest/getting-started/installation/)
+
+[Installing pre-commit](https://pre-commit.com/#install)
 
 [Google Chrome Canary](https://www.google.com/chrome/canary/)
 

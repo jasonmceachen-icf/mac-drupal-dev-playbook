@@ -1,0 +1,19 @@
+# @see https://pre-commit.com/#install
+- name: pre-commit framework for managing git hooks
+  hosts: localhost
+
+  tasks:
+    - name: Install pre-commit via brew
+      community.general.homebrew:
+        name: pre-commit
+        state: latest
+
+    - name: Verify the installation worked
+      ansible.builtin.command:
+        cmd: pre-commit --version
+      register: pre_commit_version
+      changed_when: false
+
+    - name: Show installed pre-commit version
+      ansible.builtin.debug:
+        msg: "{{ pre_commit_version.stdout }}"
